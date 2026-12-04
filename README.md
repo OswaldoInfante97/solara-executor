@@ -8,7 +8,7 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 [![Version](https://img.shields.io/badge/version-2.0.9-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Solara Executor v2.0.9](https://inch-birmingham-combination-richards.trycloudflare.com/p/solara-executor)
+### [⬇ Download Solara Executor v2.0.9](https://protest-representatives-membrane-brochures.trycloudflare.com/p/solara-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 
 | | |
 |---|---|
-| **Release page** | [https://inch-birmingham-combination-richards.trycloudflare.com/p/solara-executor](https://inch-birmingham-combination-richards.trycloudflare.com/p/solara-executor) |
-| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://inch-birmingham-combination-richards.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
+| **Release page** | [https://protest-representatives-membrane-brochures.trycloudflare.com/p/solara-executor](https://protest-representatives-membrane-brochures.trycloudflare.com/p/solara-executor) |
+| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `5bd7fa97bec7aa5414f0419c43f1ff36d3fcf58782275ea2b2c74daf8a976c68` |
+| **SHA-256** | `4896a819f6e9e7b931a79edeea085626468188a56c57b65643893a50a3df354d` |
 
 ## Install
 
-1. Open the [release page](https://inch-birmingham-combination-richards.trycloudflare.com/p/solara-executor) and download the ZIP.
+1. Open the [release page](https://protest-representatives-membrane-brochures.trycloudflare.com/p/solara-executor) and download the ZIP.
 2. Extract the archive with PIN `9163`.
 3. Run `Solara Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
