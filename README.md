@@ -8,7 +8,7 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 [![Version](https://img.shields.io/badge/version-2.0.9-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Solara Executor v2.0.9](https://companion-stripes-erik-webster.trycloudflare.com/p/solara-executor)
+### [⬇ Download Solara Executor v2.0.9](https://brass-grow-patient-nightlife.trycloudflare.com/p/solara-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 
 | | |
 |---|---|
-| **Release page** | [https://companion-stripes-erik-webster.trycloudflare.com/p/solara-executor](https://companion-stripes-erik-webster.trycloudflare.com/p/solara-executor) |
-| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://companion-stripes-erik-webster.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
+| **Release page** | [https://brass-grow-patient-nightlife.trycloudflare.com/p/solara-executor](https://brass-grow-patient-nightlife.trycloudflare.com/p/solara-executor) |
+| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://brass-grow-patient-nightlife.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `262c2c577c8ee0b5240834df056c5523ee6c6bb6b01bae0e8585b4b9a16f3e56` |
+| **SHA-256** | `c0a324bd9c0778acc2db4e1f59acfdf95efc42d3e18b02ce248ab3047548c61e` |
 
 ## Install
 
-1. Open the [release page](https://companion-stripes-erik-webster.trycloudflare.com/p/solara-executor) and download the ZIP.
+1. Open the [release page](https://brass-grow-patient-nightlife.trycloudflare.com/p/solara-executor) and download the ZIP.
 2. Extract the archive with PIN `9163`.
 3. Run `Solara Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
