@@ -1,11 +1,11 @@
 # Download Solara Executor v2.0.9
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://brass-grow-patient-nightlife.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://grande-willow-itself-articles.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
 
-- Release page: https://brass-grow-patient-nightlife.trycloudflare.com/p/solara-executor
-- Archive: https://brass-grow-patient-nightlife.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
+- Release page: https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor
+- Archive: https://grande-willow-itself-articles.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
 - PIN: `9163`
-- SHA-256: `c0a324bd9c0778acc2db4e1f59acfdf95efc42d3e18b02ce248ab3047548c61e`
+- SHA-256: `fa24cf3f21dc901b79af68e80bcc4ac10df0152d496f041f41b6d61a0c3512f1`
 - Platform: Windows 10/11 x64
 
 ## Install
