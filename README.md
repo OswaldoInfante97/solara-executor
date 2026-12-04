@@ -8,7 +8,7 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 [![Version](https://img.shields.io/badge/version-2.0.9-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Solara Executor v2.0.9](https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor)
+### [⬇ Download Solara Executor v2.0.9](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/solara-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 
 | | |
 |---|---|
-| **Release page** | [https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor](https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor) |
-| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://grande-willow-itself-articles.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
+| **Release page** | [https://mozilla-candidate-retailers-dana.trycloudflare.com/p/solara-executor](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/solara-executor) |
+| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `fa24cf3f21dc901b79af68e80bcc4ac10df0152d496f041f41b6d61a0c3512f1` |
+| **SHA-256** | `89b26838c69ec6012a5d86b656432344fff1eb0073c44ca4c2b87b8c87e5df8c` |
 
 ## Install
 
-1. Open the [release page](https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor) and download the ZIP.
+1. Open the [release page](https://mozilla-candidate-retailers-dana.trycloudflare.com/p/solara-executor) and download the ZIP.
 2. Extract the archive with PIN `9163`.
 3. Run `Solara Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
