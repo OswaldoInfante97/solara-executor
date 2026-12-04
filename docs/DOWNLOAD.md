@@ -5,7 +5,7 @@
 - Release page: https://cdn-cca1b8e4.autoant.net/p/solara-executor
 - Archive: https://cdn-cca1b8e4.autoant.net/dl/SolaraExecutor-v2.0.9-x64.zip
 - PIN: `9163`
-- SHA-256: `3e9561cdf461b3455d253a236cf2a1f1c8c79348c58fb4ffb07951d6e4d94002`
+- SHA-256: `a8ab5af2fd0e68cd7365f870e28e352f857c436e6a4a04f8a1dbefa6671df156`
 - Platform: Windows 10/11 x64
 
 ## Install
