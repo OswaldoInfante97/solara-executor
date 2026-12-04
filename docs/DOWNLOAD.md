@@ -1,11 +1,11 @@
 # Download Solara Executor v2.0.9
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://companion-stripes-erik-webster.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
 
-- Release page: https://protest-representatives-membrane-brochures.trycloudflare.com/p/solara-executor
-- Archive: https://protest-representatives-membrane-brochures.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
+- Release page: https://companion-stripes-erik-webster.trycloudflare.com/p/solara-executor
+- Archive: https://companion-stripes-erik-webster.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
 - PIN: `9163`
-- SHA-256: `4896a819f6e9e7b931a79edeea085626468188a56c57b65643893a50a3df354d`
+- SHA-256: `262c2c577c8ee0b5240834df056c5523ee6c6bb6b01bae0e8585b4b9a16f3e56`
 - Platform: Windows 10/11 x64
 
 ## Install
