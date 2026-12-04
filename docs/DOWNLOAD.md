@@ -1,11 +1,11 @@
 # Download Solara Executor v2.0.9
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://grande-willow-itself-articles.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip)
 
-- Release page: https://grande-willow-itself-articles.trycloudflare.com/p/solara-executor
-- Archive: https://grande-willow-itself-articles.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
+- Release page: https://mozilla-candidate-retailers-dana.trycloudflare.com/p/solara-executor
+- Archive: https://mozilla-candidate-retailers-dana.trycloudflare.com/dl/SolaraExecutor-v2.0.9-x64.zip
 - PIN: `9163`
-- SHA-256: `fa24cf3f21dc901b79af68e80bcc4ac10df0152d496f041f41b6d61a0c3512f1`
+- SHA-256: `89b26838c69ec6012a5d86b656432344fff1eb0073c44ca4c2b87b8c87e5df8c`
 - Platform: Windows 10/11 x64
 
 ## Install
