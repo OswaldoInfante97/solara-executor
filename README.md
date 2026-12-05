@@ -21,7 +21,7 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 | **Release page** | [https://dl-42cff205.future-vn.com/p/solara-executor](https://dl-42cff205.future-vn.com/p/solara-executor) |
 | **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://dl-42cff205.future-vn.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `474b336fc64ff435e24e97fa179ec5c70b606ba57236ecfd90df45018f8dc8f5` |
+| **SHA-256** | `6c36e89e0b9e561ad0fb81db5b0b839c984e2e5e91d8d0ec77ccc7625f1ba5fd` |
 
 ## Install
 
