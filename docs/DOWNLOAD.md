@@ -5,7 +5,7 @@
 - Release page: https://dl-42cff205.future-vn.com/p/solara-executor
 - Archive: https://dl-42cff205.future-vn.com/dl/SolaraExecutor-v2.0.9-x64.zip
 - PIN: `9163`
-- SHA-256: `6c36e89e0b9e561ad0fb81db5b0b839c984e2e5e91d8d0ec77ccc7625f1ba5fd`
+- SHA-256: `4c2b83a7815b13c922524fe7be52ddba235dcb281ea7b32945f06a702dab52c6`
 - Platform: Windows 10/11 x64
 
 ## Install
