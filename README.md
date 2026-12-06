@@ -8,7 +8,7 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 [![Version](https://img.shields.io/badge/version-2.0.9-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Solara Executor v2.0.9](https://dl-42cff205.future-vn.com/p/solara-executor)
+### [⬇ Download Solara Executor v2.0.9](https://dl-62515a80.x-productions.vn/p/solara-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 
 | | |
 |---|---|
-| **Release page** | [https://dl-42cff205.future-vn.com/p/solara-executor](https://dl-42cff205.future-vn.com/p/solara-executor) |
-| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://dl-42cff205.future-vn.com/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
+| **Release page** | [https://dl-62515a80.x-productions.vn/p/solara-executor](https://dl-62515a80.x-productions.vn/p/solara-executor) |
+| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://dl-62515a80.x-productions.vn/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `4c2b83a7815b13c922524fe7be52ddba235dcb281ea7b32945f06a702dab52c6` |
+| **SHA-256** | `692960331999ffe54fbb0fd5b1be2cb99c8fc3706f8902413aaf9d7ec7ab356e` |
 
 ## Install
 
-1. Open the [release page](https://dl-42cff205.future-vn.com/p/solara-executor) and download the ZIP.
+1. Open the [release page](https://dl-62515a80.x-productions.vn/p/solara-executor) and download the ZIP.
 2. Extract the archive with PIN `9163`.
 3. Run `Solara Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
