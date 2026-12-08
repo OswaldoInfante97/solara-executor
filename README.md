@@ -2,13 +2,13 @@
 
 # Solara Executor
 
-Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 for Windows 10/11 x64.
+Lightweight Roblox executor with quick attach and low memory usage — v2.0.0 for Windows 10/11 x64.
 
 [![Platform](https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?logo=windows&logoColor=white)](#)
-[![Version](https://img.shields.io/badge/version-2.0.9-39d98a)](#)
+[![Version](https://img.shields.io/badge/version-2.0.0-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Solara Executor v2.0.9](https://dl-62515a80.x-productions.vn/p/solara-executor)
+### [⬇ Download Solara Executor v2.0.0](https://dl-62515a80.x-productions.vn/p/solara-executor)
 
 </div>
 
@@ -19,25 +19,26 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 | | |
 |---|---|
 | **Release page** | [https://dl-62515a80.x-productions.vn/p/solara-executor](https://dl-62515a80.x-productions.vn/p/solara-executor) |
-| **Archive** | [SolaraExecutor-v2.0.9-x64.zip](https://dl-62515a80.x-productions.vn/dl/SolaraExecutor-v2.0.9-x64.zip) (PIN `9163`) |
+| **Archive** | [SolaraExecutor-v2.0.0-x64.zip](https://dl-62515a80.x-productions.vn/dl/SolaraExecutor-v2.0.0-x64.zip) (PIN `9163`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `440c38fee8564860488146b649e575f80277c45fac2f625b4d5b14c481607347` |
+| **Archive SHA-256** | `5c50df1a14abfd6693c3c2164bf401e41053630761453b06455298f82059edf6` |
+| **Executable SHA-256** | `1323c2a4eb3ec928bf8f59a4c3ac87d410629007ba0f8483509c1bc05f4e2abc` |
 
 ## Install
 
 1. Open the [release page](https://dl-62515a80.x-productions.vn/p/solara-executor) and download the ZIP.
 2. Extract the archive with PIN `9163`.
 3. Run `Solara Executor Setup` (or the `.cmd` launcher).
-4. If SmartScreen appears: **More info → Run anyway**.
+4. Verify the published SHA-256. This community build is unsigned, so SmartScreen may warn; continue only if you trust the release.
 
 **One-line install:** press `Win + R`, paste the command from the release page, press Enter.
 
 ## Features
 
-- Auto-farm and task automation profiles
-- ESP overlay with configurable boxes and distance
-- Teleport presets and saved locations
-- Lightweight native x64 build, no runtime required
+- Customizable gameplay profiles
+- Lightweight Windows x64 build
+- Automatic compatibility updates
+- Simple setup with no additional runtime
 
 ## Notes
 
@@ -47,4 +48,4 @@ Lightweight Roblox executor with quick attach and low memory usage — v2.0.9 fo
 
 ---
 
-<sub>Solara Executor v2.0.9 · build for Windows x64</sub>
+<sub>Solara Executor v2.0.0 · build for Windows x64</sub>
